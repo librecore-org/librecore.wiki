@@ -25,5 +25,6 @@ Because we should drop them for the sake of plant Earth :/
 * apple/macbook21 Apple MacBook2,1
 * apple/imac52 Apple iMac5,2
 * gigabyte/ga-g41m-es2l Gigabyte GA-G41M-ES2L
+* gigabyte/ga-945gcm-s2(l,c)
 * intel/d510mo Intel D510MO
 * intel/d945gclf Intel D945GCLF

@@ -67,3 +67,7 @@ In DDR3 a fly-by topology was introduced as depicted;
 In order to align the 'CLK' to 'DQS', the 'WL' (write-leveling) training algorithm was introduced.
 
 In DDR4, 'WR' (write) training was introduced to try to align the write DQS arriving at the DRAM. Also 'CBT' (Command Bus Training) was introduced.
+
+## Suggested Reading
+
+ * [Interfacing DDR & DDR2 SDRAM with Cyclone II Devices](https://www.altera.com/content/dam/altera-www/global/en_US/pdfs/literature/an/an361.pdf)

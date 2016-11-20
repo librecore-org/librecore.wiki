@@ -2,6 +2,20 @@
 
 The following is to aid in understanding both the electronic and software aspects of training up DDR memory controllers in 'librecore'. This particular aspect is one of the most challenging aspects of modern firmware and is typically not well documented for new comers.
 
+## Subsystem Latency Fundamentals
+
+Typically in electronics we define 'latency' as the round-trip time via multiple subsystems. In the specific case of DDR memory and a CPU our architecture may look something like the following:
+
+```
+             +----------+-----+-----+                          |````\
+ ( CPU ) <-> | DDR ctrl | phy | I/O |<--- mainboard traces --->|DRAM |
+             +----------+-----+-----+                          |..../
+             \  ,,area of focus,,  /
+              \___________________/
+```
+
+The relationship between the CPU and Controllers command can be considered to take X cylces while the Controller to Physical takes Y cycles while the I/O path is in the domain of nanoseconds. Obviously the board has its own associated latency. After all these cumulative latencies there is the response path of Y' and X' which need not be the same as Y and X. Therefore there are a number of latencies to consider in the overall subsystem.
+
 ## Signaling Fundamentals
 
 The DDR system is composed of two fundamental blocks, the DDR controller and the DIMM modules themselves. These two blocks are connected across the mainboard by way of traces that form specific data lines.

@@ -30,7 +30,7 @@ Because we should drop them for the sake of plant Earth :/
 *****
 
 ## Directories needed for working minimal build of above targets
-
+`
 ./src/mainboard/apple/macbook11
 ./src/mainboard/apple/imac52
 ./src/mainboard/apple/macbook21
@@ -106,3 +106,4 @@ Because we should drop them for the sake of plant Earth :/
 ./3rdparty/vboot
 ./3rdparty/libhwbase
 ./3rdparty/chromeec
+`

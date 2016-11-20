@@ -98,7 +98,7 @@ Because we should drop them for the sake of plant Earth :/
 ./util/romcc
 ./util/kconfig
 ./util/nvidia
-./util/crossgcc/Makefile.inc (touch empty file)
+./util/crossgcc/Makefile.inc
 ./util/genbuild_h
 ./payloads
 ./3rdparty/libgfxinit
@@ -107,3 +107,9 @@ Because we should drop them for the sake of plant Earth :/
 ./3rdparty/libhwbase
 ./3rdparty/chromeec
 `
+## Notes regarding included files:
+* /util/crossgcc/Makefile.inc : just touch empty file and you can build without crossgcc, select in menuconfig build with any other toolchain.
+
+* 3rdparty is tricky to get rid of, it's tied into the main Makefile to clone stuff from it
+
+* vendorcode would be nice to remove completely, currently needed due to some useless missing symbols -Wundef (and warnings as errors)

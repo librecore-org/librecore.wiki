@@ -25,3 +25,15 @@ connected in the following way:
   |     L.   |                 |      E. | 
   +----------+                 +---------+
 ```
+
+Typically the DDR interface is a wide and parallel interface and there are three important timings; The 'CA' (Command Address) is sampled by the 'CLK' (Clock), 'DQ' (Data) is sampled by the 'DQS' (Data Strobe) and finally the 'CLK' and 'DQS' being aligned so the domain crossing between the 'CLK' and 'DQS happens properly.
+
+In order to make all these timings optimal there are various training modes that have been introduced to aid in optimizing all the timings.
+
+In DDR2 some examples are;
+
+ * OCD calibration or the automatic version, ZQ calibration. 
+ * RD training (read training pattern) to align the DTS/DQ.
+ * CA training to allow the host to tune the CA relationship.
+
+In DDR3 there is a fly-by topology..

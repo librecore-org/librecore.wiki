@@ -1,5 +1,8 @@
 # List of coreboot targets to include (!)
 
+What x86 boards are super old and essentially just bricks compared to days hardware perf?
+Because we should drop them for the sake of plant Earth :/
+
 ## AMD x86 (non-AGESA)
 * asus/kcma-d8 ASUS KCMA-D8
 * asus/kfsn4-dre ASUS KFSN4-DRE

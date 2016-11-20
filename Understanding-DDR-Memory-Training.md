@@ -36,7 +36,7 @@ In DDR2 some examples are;
  * RD training (read training pattern) to align the DTS/DQ.
  * CA training to allow the host to tune the CA relationship.
 
-In DDR3 there is a fly-by topology as depicted;
+In DDR3 a fly-by topology was introduced as depicted;
 ```
            [ DRAM modules ]
  .--[-]--[-]--[-]--[-]--[-]--[-]--> CA bus "fly-by"
@@ -47,3 +47,7 @@ In DDR3 there is a fly-by topology as depicted;
       \   \     \   /    /   /
        .....( DQ + DQS ).....
 ```
+
+In order to align the 'CLK' to 'DQS', the 'WL' (write-leveling) training algorithm was introduced.
+
+In DDR4, 'WR' (write) training was introduced to try to align the write DQS arriving at the DRAM. Also 'CBT' (Command Bus Training) was introduced.

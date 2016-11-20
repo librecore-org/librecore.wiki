@@ -71,3 +71,4 @@ In DDR4, 'WR' (write) training was introduced to try to align the write DQS arri
 ## Suggested Reading
 
  * [Interfacing DDR & DDR2 SDRAM with Cyclone II Devices](https://www.altera.com/content/dam/altera-www/global/en_US/pdfs/literature/an/an361.pdf)
+ * [Timing Constraints](http://www.alterawiki.com/wiki/Timing_Constraints)

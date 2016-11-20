@@ -38,7 +38,7 @@ In DDR2 some examples are;
 
 In DDR3 there is a fly-by topology as depicted;
 ```
-
+           [ DRAM modules ]
  .--[-]--[-]--[-]--[-]--[-]--[-]--> CA bus "fly-by"
  |   ^    ^    ^    ^    ^    ^
  |   |    |    |    |    |    |

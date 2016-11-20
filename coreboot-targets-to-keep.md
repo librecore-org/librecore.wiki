@@ -29,7 +29,7 @@ Because we should drop them for the sake of plant Earth :/
 
 *****
 
-## Directories needed for working minimal build of above targets
+## Directories needed for working minimal build of above targets (compile tested)
 `
 ./src/mainboard/apple/macbook11
 ./src/mainboard/apple/imac52

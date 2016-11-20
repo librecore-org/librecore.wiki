@@ -3,7 +3,7 @@ Because we should drop them for the sake of plant Earth :/
 
 ## AMD x86 (non-AGESA)
 * asus/kcma-d8 ASUS KCMA-D8
-* asus/kfsn4-dre ASUS KFSN4-DRE
+* asus/kfsn4-dre ASUS KFSN4-DRE(-K8)
 * asus/kgpe-d16 ASUS KGPE-D16
 * (need to work on Lenovo G505s)
 * (need to work on ASUS F2A85-M)

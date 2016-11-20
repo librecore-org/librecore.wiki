@@ -52,6 +52,12 @@ In DDR2 some examples are;
  * RD training (read training pattern) to align the DTS/DQ.
  * CA training to allow the host to tune the CA relationship.
 
+### The Fly-by Topology
+
+For better signal quality at higher speed grades, DDR3 adopts a so called "Fly-by" architecture for the commands, addresses and clock signals. This effectively reduced the number of stubs and signaling length from the DDR2 T-Branch architecture to a more elegant and straightforward design.
+
+The Fly-by topology generally connects the DRAM chips on the memory module in a series, and at the end of the linear connection is a grounded termination point that absorbs residual signals, to prevent them from being reflected back along the bus.
+
 In DDR3 a fly-by topology was introduced as depicted;
 ```
            [ DRAM modules ]

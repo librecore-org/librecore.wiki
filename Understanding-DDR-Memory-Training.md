@@ -4,4 +4,24 @@ The following is to aid in understanding both the electronic and software aspect
 
 ## Signaling Fundamentals
 
-..
+The DDR system is composed of two fundamental blocks, the DDR controller and the DIMM modules themselves. These two blocks are connected across the mainboard by way of traces that form specific data lines.
+
+These data lines are named as follows:
+
+ * CA
+ * CLK
+ * DQ
+ * DQS
+
+connected in the following way:
+
+```
+  +----------+                 +---------+
+  | D   C    |<----- CA ------>|  D   M  |
+  | D   O    |<----- CLK ----->|  I   O  |
+  | R   N    |                 |  M   D  |
+  |     T    |<----- DQ ------>|  M   U  |
+  |     R    |<----- DQS ----->|      L  |
+  |     L.   |                 |      E. | 
+  +----------+                 +---------+
+```

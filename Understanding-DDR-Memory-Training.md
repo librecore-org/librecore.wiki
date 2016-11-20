@@ -64,7 +64,7 @@ In DDR3 a fly-by topology was introduced as depicted;
        .....( DQ + DQS ).....
 ```
 
-In order to align the 'CLK' to 'DQS', the 'WL' (write-leveling) training algorithm was introduced.
+Despite the advantages of the Fly-by topology, there is an added complexity; the sequential Fly-by connection of the Command-Address-Clock bus to the DRAMs will cause increasing Clock Skew with the Data bus at every DRAM down the line. In short, the Command-Address-Clock bus signals travel down the line with increasing delay. In order to align the 'CLK' to 'DQS', the 'WL' (write-leveling) training algorithm was introduced.
 
 In DDR4, 'WR' (write) training was introduced to try to align the write DQS arriving at the DRAM. Also 'CBT' (Command Bus Training) was introduced.
 

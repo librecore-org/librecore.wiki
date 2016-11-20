@@ -36,4 +36,14 @@ In DDR2 some examples are;
  * RD training (read training pattern) to align the DTS/DQ.
  * CA training to allow the host to tune the CA relationship.
 
-In DDR3 there is a fly-by topology..
+In DDR3 there is a fly-by topology as depicted;
+```
+
+ .--[-]--[-]--[-]--[-]--[-]--[-]--> CA bus "fly-by"
+ |   ^    ^    ^    ^    ^    ^
+ |   |    |    |    |    |    |
+  \__|____|____|____|____|____|__.<
+     |    |    |    |    |    |
+      \   \     \   /    /   /
+       .....( DQ + DQS ).....
+```

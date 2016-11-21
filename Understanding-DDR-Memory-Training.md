@@ -50,7 +50,8 @@ The clocks to which we have been referring so far are the clock rates on the “
 To the DRAM vendor, 2n-prefetch means that the internal data bus can be twice the width of the external data bus, and therefore the internal column access frequency can be half of the external data transfer rate.
 
 That is, for each single read access cycle internal to the device, two external data words are provided, as shown:
-```Simplified Block Diagram of 2n-Prefetch (Read)
+Simplified Block Diagram of 2n-Prefetch (Read)
+```
  F                +---------------------+  n-bit
  r          +---->| n-bit Data Register |`\  data  /`.(DQS)
  o   2n-bit |     +---------------------+  \      /    +-----------+ [ n-bit data + DQS ]
@@ -62,7 +63,8 @@ That is, for each single read access cycle internal to the device, two external 
 ```
 
 Similarly, two external data words written to the device are internally combined and written in one internal access, as shown:
-```Simplified Block Diagram of 2n-Prefetch (Write)
+Simplified Block Diagram of 2n-Prefetch (Write)
+```
  ...cant be bothered.
 ```
 

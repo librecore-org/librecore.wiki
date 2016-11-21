@@ -110,6 +110,26 @@ In DDR4, 'WR' (write) training was introduced to try to align the write DQS arri
 The DDR PHY Interface (DFI) is an interface protocol that defines the connectivity between a DDR memory controller (MC) and a DDR physical interface (PHY) for DDR memory devices. The protocol defines the signals, signal relationships, and timing parameters required to transfer control information, read and write data to and from the DRAM devices over the DFI. This interface does not encompass all of the features of the MC or the PHY, nor does it put
 any restrictions on how the PHY or the MC interface to other aspects of the system such as DFT, other system calibration capabilities, or other signals that may exist between the MC and the PHY for a particular implementation.
 
+### Serial Presence Detect (SPD)
+
+Some memory modules are soldered to the mainboard as part of the hardware.  This configuration is a fixed one, and thus the memory controller has a fixed configuration.
+However, most DIMM modules are not part of the board themselves, i.e. they are added later in the form of a socketed module.  This means that the MC cannot automatically know what kind of DIMM is plugged in at boot time and would not know how to initialize the DIMM since all DIMMs have different electrical parameters.  This problem is solved by the presence of a separate miniature EEPROM on every DIMM module.  The SPD EEPROM stores the electrical parameters of the DIMM usually compacted into a maximum of 256 bytes.  Each DIMM socket has a unique SMBUS address which maps each socket of the mainboard to a particular SPD EEPROM on the DIMM.
+
+```
+ +---------------------------+
+ |          +------------+   |
+ |  DIMM    | SPD EEPROM |   |
+ |          +----||------+   |
+ |--||||---------||----------| 
+{   ||||         ||           }
+|---||||---------||-----------|
+|   ||||         ||  DIMM X   |
+|   ||||         ||  SOCKET   |
++---||||---------||-----------+
+    ||||         ||
+(DDR signals)  (SMBUS) Address 0xYY
+```
+
 ## Hardware specific configuration
 
 Due to each target board having different physical electronic characteristics, the subsystem latencies will vary greatly and so each target must be considered with its own set of challenges.  The steps required for memory initialization include the generic command sequencing according to the relevant JEDEC standard (DDR2/3/4), but the actual commands required vary from one memory controller to another due to hardware implementation.

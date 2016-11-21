@@ -66,7 +66,20 @@ Simplified Block Diagram of 2n-Prefetch (Read)
 Similarly, two external data words written to the device are internally combined and written in one internal access, as shown:
 Simplified Block Diagram of 2n-Prefetch (Write)
 ```
- ...cant be bothered.
+                        +-----------+
+ DQ0-DQi ----|>--.----->| D       Q |`\ n-bit data
+                 |      |           |  \.____.
+                 |      | n-bit     |        |
+                 |  +---|> Data Reg |        |
+                 |  |   +-----------+        |
+                 |  |                n-bit   |
+                 |  |   +-----------+   data `\     +-----------+  2n-bit data
+                 +--|-->| D       Q |`---/-----+--->| D       Q |.--/-- To DRAM
+                    |   |           |               |  2n-bit   |         Core.
+                    |   | n-bit     |               |  Data Reg |
+ DQS --------|>-----+--o|> Data Reg |           +---|>          |
+                        +-----------+           |   +-----------+
+                                             CK.|
 ```
 
 ## Signaling Fundamentals

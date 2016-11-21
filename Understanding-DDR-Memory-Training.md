@@ -18,6 +18,25 @@ The relationship between the CPU and Controllers command can be considered to ta
 
 Additionally, the Controller need not send on data in-order as the Controllers tries to optimize the bus usage such there is always traffic on the bus. Therefore you must consider both the "optimal case" and the "average case" when considering the latency of a given test pattern or the latency of a series of test patters respectively. Naturally there is the "worst case" latency for which we can tolerate along the entire path.
 
+### DDR latency
+
+The DDR latency is the time the memory controller (MC) must wait between requesting data and the actual delivery of the data. It is also known as Column Address Strobe (CAS) Latency or simply CL. The value of the CL is usually expressed in terms of clock cycles. For an example, a DIMM with CL3 implies that the memory controller must wait three clock cycles until data is delivered after a request is made.
+
+```
+ ^
+ |__|***|___|***|__|**
+ +--|--------------|---> Clock
+ |  |              |
+ ^  |              |
+ |_|****|__        |
+ +-----------------|---> Command
+ |                 |
+ ^  |              |
+ |  |<--- CL ----->|&&|
+ +---------------------> Data Out (CL3)
+ |
+```
+
 ## Signaling Fundamentals
 
 The DDR system is composed of two fundamental blocks, the DDR controller and the DIMM modules themselves. These two blocks are connected across the mainboard by way of traces that form specific data lines.

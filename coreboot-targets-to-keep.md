@@ -110,7 +110,7 @@ Because we should drop them for the sake of plant Earth :/
 ## Notes regarding included files:
 * /util/crossgcc/Makefile.inc : just touch empty file and you can build without crossgcc, select in menuconfig build with any other toolchain.
 
-* 3rdparty is tricky to get rid of, it's tied into the main Makefile to clone stuff from it
+* 3rdparty is tricky to get rid of, it's tied into the main Makefile to clone stuff from it.  It contains vboot which needs stubbing out in commonlib, as 3rdparty is currently an include path.
 
 * vendorcode would be nice to remove completely, currently needed due to some useless missing symbols -Wundef (and warnings as errors)
 

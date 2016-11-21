@@ -76,7 +76,7 @@ In DDR4, 'WR' (write) training was introduced to try to align the write DQS arri
 
 ## Hardware specific configuration
 
-To perform memory initialization on a relevant x86 board, for example, it requires a large number of hardware-specific steps.  These steps of course include the generic command sequencing according to the relevant JEDEC standard, but the actual commands required vary from one memory controller to another.  This, in particular, is the main reason why ram initialization is such a difficult problem to solve, since every memory controller has different implementations of the DDR control mechanism.
+To perform memory initialization on a relevant x86 board, for example, it requires a large number of hardware-specific steps.  These steps include the generic command sequencing according to the relevant JEDEC standard (DDR2/3/4), but the actual commands required vary from one memory controller to another.  This, in particular, is the main reason why ram initialization is such a difficult problem to solve, since every memory controller has different implementations of the DDR control mechanism.
 
 ## Suggested Reading
 

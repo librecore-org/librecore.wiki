@@ -113,3 +113,5 @@ Because we should drop them for the sake of plant Earth :/
 * 3rdparty is tricky to get rid of, it's tied into the main Makefile to clone stuff from it
 
 * vendorcode would be nice to remove completely, currently needed due to some useless missing symbols -Wundef (and warnings as errors)
+
+* src/commonlib is needed to compile firmware, not just the tools, so we need to have it in a separate repo so we can stub out vboot/fsp in both cases (?)

@@ -52,14 +52,15 @@ To the DRAM vendor, 2n-prefetch means that the internal data bus can be twice th
 That is, for each single read access cycle internal to the device, two external data words are provided, as shown:
 Simplified Block Diagram of 2n-Prefetch (Read)
 ```
- F                +---------------------+  n-bit
- r          +---->| n-bit Data Register |`\  data  /`.(DQS)
- o   2n-bit |     +---------------------+  \      /    +-----------+ [ n-bit data + DQS ]
- m ----/-/--+                               +----`---->| D0   MUX  |    `.
-            |                               +----.---->| D1   C  Q |----/---|>-- All DQ & DQS o/p's
- R          |     +---------------------+  /      \    +------|----+
- A          +---->| n-bit Data Register | / n-bit  \          `--- Clkd
- M core.          +---------------------+`   data   `.(DQS)
+ F                +------------+  n-bit
+ r          +---->| n-bit Data |`\  data  /`.(DQS)
+ o   2n-bit |     |  Register  |  \      /    +-----------+ [ n-bit data + DQS ]
+ m ----/-/--+     +------------+   +----`---->| D0   MUX  |    `.
+            |                      +----.---->| D1   C  Q |----/---|>-- All DQ & DQS 
+ R          |     +------------+  /      \    +------|----+               outputs.
+ A          +---->| n-bit Data | / n-bit  \          `--- Clkd
+ M core.          |  Register  |`    data  `.(DQS)
+                  +------------+
 ```
 
 Similarly, two external data words written to the device are internally combined and written in one internal access, as shown:

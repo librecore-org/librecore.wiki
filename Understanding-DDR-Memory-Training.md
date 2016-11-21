@@ -74,6 +74,10 @@ Despite the advantages of the Fly-by topology, there is an added complexity; the
 
 In DDR4, 'WR' (write) training was introduced to try to align the write DQS arriving at the DRAM. Also 'CBT' (Command Bus Training) was introduced.
 
+## Hardware specific configuration
+
+To perform memory initialization on a relevant x86 board, for example, it requires a large number of hardware-specific steps.  These steps of course include the generic command sequencing according to the relevant JEDEC standard, but the actual commands required vary from one memory controller to another.  This, in particular, is the main reason why ram initialization is such a difficult problem to solve, since every memory controller has different implementations of the DDR control mechanism.
+
 ## Suggested Reading
 
  * [Interfacing DDR & DDR2 SDRAM with Cyclone II Devices](https://www.altera.com/content/dam/altera-www/global/en_US/pdfs/literature/an/an361.pdf)

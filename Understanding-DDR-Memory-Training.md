@@ -113,7 +113,7 @@ any restrictions on how the PHY or the MC interface to other aspects of the syst
 ### Serial Presence Detect (SPD)
 
 Some memory modules are soldered to the mainboard as part of the hardware.  This configuration is a fixed one, and thus the memory controller has a fixed configuration.
-However, most DIMM modules are not part of the board themselves, i.e. they are added later in the form of a socketed module.  This means that the MC cannot automatically know what kind of DIMM is plugged in at boot time and would not know how to initialize the DIMM since all DIMMs have different electrical parameters.  This problem is solved by the presence of a separate miniature EEPROM on every DIMM module.  The SPD EEPROM stores the electrical parameters of the DIMM usually compacted into a maximum of 256 bytes.  Each DIMM socket has a unique SMBUS address which maps each socket of the mainboard to a particular SPD EEPROM and thus maps it to a unique DIMM.
+However, most DIMM modules are not part of the board themselves, i.e. they are added later in the form of a socketed module.  This means that the MC cannot know in advance what kind of DIMM is plugged in at boot time and would not know how to initialize the DIMM since all DIMMs have different electrical parameters.  This problem is solved by the presence of a separate miniature EEPROM on every DIMM module.  The SPD EEPROM stores the electrical parameters of the DIMM usually compacted into a maximum of 256 bytes.  Each DIMM socket has a unique SMBUS address which maps each socket of the mainboard to a particular SPD EEPROM and thus maps it to a unique DIMM.
 
 ```
  +---------------------------+

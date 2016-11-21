@@ -115,3 +115,12 @@ Because we should drop them for the sake of plant Earth :/
 * vendorcode would be nice to remove completely, currently needed due to some useless missing symbols -Wundef (and warnings as errors)
 
 * src/commonlib is needed to compile firmware, not just the tools, so we need to have it in a separate repo so we can stub out vboot/fsp in both cases (?)
+
+* problematic 3rdparty includes:
+```
+src/ec/google/chromeec/Makefile.inc:CHROMEEC_SOURCE ?= $(top)/3rdparty/chromeec
+util/cbfstool/Makefile:VBOOT_SOURCE ?= $(top)/3rdparty/vboot
+Makefile.inc:forgetthis:=$(if $(GIT),$(shell git submodule update --init --checkout 3rdparty/blobs))
+Makefile.inc:CPPFLAGS_common += -I3rdparty
+Makefile.inc:	for d in 3rdparty/{blobs,libhwbase,libgfxinit}; do
+```

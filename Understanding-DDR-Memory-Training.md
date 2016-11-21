@@ -41,11 +41,30 @@ Note that the latencies are higher for DDR3 > DDR2 > DDR and so have an addition
 
 When comparing DIMM modules with different clock rates, you need to do some math to be able to compare the latencies. Notice that we are talking about "clock cycles." When the clock is higher, each clock cycle is shorter (i.e., shorter period).
 
-### DDR Prefetch
+### DDR 2n-Prefetch Architecture
 
 Dynamic memories store data inside an array of tiny capacitors. DDR memories transfer two bits of data per clock cycle from the memory array to the memory internal I/O buffer. This is called 2-bit prefetch. On DDR2 this internal datapath was increased to four bits, and on DDR3 it was raised again to eight bits. This is actually the trick that allows DDR3 to work at higher clock rates than DDR2, and DDR2 at higher clock rates than DDR.
 
 The clocks to which we have been referring so far are the clock rates on the “external world,” i.e., on the I/O interface from the memory, where the communication between the memory and the memory controller takes place. Internally, however, the memory works a little differently.
+
+To the DRAM vendor, 2n-prefetch means that the internal data bus can be twice the width of the external data bus, and therefore the internal column access frequency can be half of the external data transfer rate.
+
+That is, for each single read access cycle internal to the device, two external data words are provided, as shown:
+```Simplified Block Diagram of 2n-Prefetch (Read)
+ F                +---------------------+  n-bit
+ r          +---->| n-bit Data Register |`\  data  /`.(DQS)
+ o   2n-bit |     +---------------------+  \      /    +-----------+ [ n-bit data + DQS ]
+ m ----/-/--+                               +----`---->| D0   MUX  |    `.
+            |                               +----.---->| D1   C  Q |----/---|>-- All DQ & DQS o/p's
+ R          |     +---------------------+  /      \    +------|----+
+ A          +---->| n-bit Data Register | / n-bit  \          `--- Clkd
+ M core.          +---------------------+`   data   `.(DQS)
+```
+
+Similarly, two external data words written to the device are internally combined and written in one internal access, as shown:
+```Simplified Block Diagram of 2n-Prefetch (Write)
+ ...cant be bothered.
+```
 
 ## Signaling Fundamentals
 

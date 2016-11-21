@@ -41,6 +41,10 @@ Note that the latencies are higher for DDR3 > DDR2 > DDR and so have an addition
 
 When comparing DIMM modules with different clock rates, you need to do some math to be able to compare the latencies. Notice that we are talking about "clock cycles." When the clock is higher, each clock cycle is shorter (i.e., shorter period).
 
+### Serial Presence Detect (SPD)
+
+...explain how it works...
+
 ### DDR 2n-Prefetch Architecture
 
 Dynamic memories store data inside an array of tiny capacitors. DDR memories transfer two bits of data per clock cycle from the memory array to the memory internal I/O buffer. This is called 2-bit prefetch. On DDR2 this internal datapath was increased to four bits, and on DDR3 it was raised again to eight bits. This is actually the trick that allows DDR3 to work at higher clock rates than DDR2, and DDR2 at higher clock rates than DDR.

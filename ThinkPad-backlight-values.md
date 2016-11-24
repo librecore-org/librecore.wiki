@@ -146,6 +146,10 @@ From thinkwiki:
 * 'LP121WX3-TLC1' (LED) 0x16011601
 * 'LP121WX3-TLA1' (LED) 0X16011601
 * 'B121EW03 V3 ' (LED) 0x16011601
+(not normally fitted but possible mod since quite good colors)
+* 'HV121WX4-110' (CCFL) 0x60016001
+* 'HV121WX4-100' (CCFL) 0x60016001
+* 'LTN121AP02001' (CCFL) 0x60016001
 -------------------------------------------------------------------------------------------
 
 

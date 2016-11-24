@@ -43,8 +43,6 @@ extract_string(unsigned char *x, int *valid_termination, int len)
 }
 ```
 
-The pwm freq used will be BASE freq in PP_DIVISOR (0x61210) divided my modulation freq  = 128 * BLC_PWM_CTL[31:16] 
-
 -------------------------------------------------------------------------------------------
 
 ```

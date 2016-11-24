@@ -29,8 +29,6 @@ extract_string(unsigned char *x, int *valid_termination, int len)
 			if (x[i] != 0x20) {
 				*valid_termination = 0;
 				return ret;
-			/*} else <- should probably be here
-			 *return ret; */
 		} else if (x[i] == 0x0a) {
 			seen_newline = 1;
 		} else {

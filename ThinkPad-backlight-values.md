@@ -10,6 +10,39 @@ i945 currently works differently in coreboot (legacy backlight mode). That reg a
  On i945 another register is used so set backlight duty cycle. Also bit 16 always needs be set to 1 and
   the value first 16 bits need to be less than the value of the last 31-16 bits.
 
+About display string in EDID:
+* the edid string begins at 0x71
+* has a max length of 13 chars (or bytes)
+* if an EDID string has a newline (0x0a) before the 13th character the next one should be a space (0x20) for the string to be valid, although this is often not the case.
+* coreboot parses the edid string like this:
+```c
+static char *
+extract_string(unsigned char *x, int *valid_termination, int len)
+{
+	static char ret[128];
+	int i, seen_newline = 0;
+
+	memset(ret, 0, sizeof(ret));
+
+	for (i = 0; i < len; i++) {
+		if (seen_newline) {
+			if (x[i] != 0x20) {
+				*valid_termination = 0;
+				return ret;
+			/*} else <- should probably be here
+			 *return ret; */
+		} else if (x[i] == 0x0a) {
+			seen_newline = 1;
+		} else {
+			/* normal characters */
+			ret[i] = x[i];
+		}
+	}
+
+	return ret;
+}
+```
+
 -------------------------------------------------------------------------------------------
 
 ```

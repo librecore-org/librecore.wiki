@@ -296,3 +296,5 @@ EDID:
 
 x200 tablet
 Model ASCII string: LTN121AP03001
+
+The thinkwiki.de website has a pretty exhaustive list of displays. Find datasheets, extract strings from it (and maybe backlight pwm value)

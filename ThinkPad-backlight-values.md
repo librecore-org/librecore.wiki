@@ -51,7 +51,7 @@ extract_string(unsigned char *x, int *valid_termination, int len)
 -------------------------------------------------------------------------------------------
 
 Vendor:   AU Optronics
-Model:    B121EW03
+Model:    'B121EW03 V6 '
 Type:     CCFL
 Value:    0x80018001
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
@@ -69,7 +69,7 @@ EDID:
 -------------------------------------------------------------------------------------------
 
 Vendor:   AU Optronics
-Model:    B121EW09
+Model:    'B121EW09 V3 '
 Type:     LED
 Value:    0x16011601
 Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
@@ -87,7 +87,7 @@ EDID:
 -------------------------------------------------------------------------------------------
 
 Vendor:   BOE-Hydis
-Model:    HV121WX4-120
+Model:    'HV121WX4-120'
 Type:     CCFL
 Value:    0x60016001
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
@@ -106,6 +106,7 @@ EDID:
 
 Vendor:   Samsung
 Model:    LTN121AT03
+Edid string: 'LTN121AT03001'
 Type:     CCFL
 Value:    0x60016001
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
@@ -123,7 +124,7 @@ EDID:
 -------------------------------------------------------------------------------------------
 
 Vendor:   Toshiba
-Model:    LTD121EWVB
+Model:    'LTD121EWVB'
 Type:     CCFL
 Value:    0x60016001
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
@@ -138,6 +139,13 @@ EDID:
 00000060: 0a3c 810a 3216 0100 3064 0055 0000 00fe  .<..2...0d.U....
 00000070: 004c 5444 3132 3145 5756 420a 2020 0081  .LTD121EWVB.  ..
 
+Guessed x200 displays
+From thinkwiki:
+* 'B121EW09 V2 ' (LED) 0x16011601
+* 'N121IB-L05' (LED) 0x16011601
+* 'LP121WX3-TLC1' (LED) 0x16011601
+* 'LP121WX3-TLA1' (LED) 0X16011601
+* 'B121EW03 V3 ' (LED) 0x16011601
 -------------------------------------------------------------------------------------------
 
 

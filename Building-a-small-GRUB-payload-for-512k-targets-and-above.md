@@ -44,3 +44,5 @@ Move the `default_payload.elf` to your coreboot working directory. Rename it to 
 This payload expects an `/etc/grub.cfg` file in the coreboot filesystem. Add this with cbfstool:
 
 `cbfstool coreboot.rom add -n etc/grub.cfg -f etc/grub.cfg -t raw`
+
+You can find an example grub.cfg for ich7 targets [here](https://github.com/librecore-org/librecore/wiki/grub.cfg-for-ich7-targets).

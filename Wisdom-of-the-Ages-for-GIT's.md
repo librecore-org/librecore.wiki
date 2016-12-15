@@ -36,7 +36,7 @@ Small commits mean to say small in complexity in what they are trying to archive
 A good metric to have in mind is to say to yourself "can I write a unit test with a boolean function that tells me the answer to the following question.." - "Can I tell *absolutely* this change does or does not change behavior X?".
 The idea here is that, one of your commits will break something in some strange way that took a lot of time you never want to spend again. As such, you want to take this commit and put it on your wall of shame, write a unit test and add it to your CI, if a commit ever tries to introduce the regression again it will be picked up.
 
-In summary, a small commit means to say 'changes one and only one functional element of the code at any time' and ideally does it in the last number of lines to change as possible to avoid 'churn'.
+In summary, a small commit means to say 'changes one and only one functional element of the code at any time' and ideally does it in the least number of lines to change as possible to avoid 'churn'.
 
 ## Churn - why do you care?
 

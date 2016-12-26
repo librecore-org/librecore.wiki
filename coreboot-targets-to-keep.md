@@ -7,6 +7,7 @@ Because we should drop them for the sake of plant Earth :/
 * asus/kgpe-d16 ASUS KGPE-D16
 * (need to work on Lenovo G505s)
 * (need to work on ASUS F2A85-M)
+* gigabyte/m57sli GA-M57SLI-S4 (tested with Athlon 64)
 
 ## ARM
 * ASUS Chromebook C201 (veyron-speedy)

@@ -1,0 +1,1 @@
+(easy x86)[http://net.cs.uni-bonn.de/fileadmin/user_upload/plohmann/x86_opcode_structure_and_instruction_overview.pdf)

@@ -1,0 +1,1 @@
+* [Cr4sh Lenovo UEFI exploit](http://blog.cr4.sh/2016/06/exploring-and-exploiting-lenovo.html)

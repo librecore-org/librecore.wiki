@@ -13,7 +13,7 @@ make menuconfig
 make
 ```
 
-Copy the resulting `bios.bin.elf` and `vgabios.bin` to a working directory, along with your previously compiled ROM.
+Copy the resulting `out/bios.bin.elf` and `out/vgabios.bin` to a working directory, along with your previously compiled ROM.
 
 Add bios.bin.elf as elf/seabios.elf to the cbfs:
 

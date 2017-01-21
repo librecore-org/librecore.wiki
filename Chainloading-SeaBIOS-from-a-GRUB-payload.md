@@ -6,6 +6,10 @@ Once your ROM is compiled, compile a SeaBIOS image:
 
 ```
 cd payloads/external/SeaBIOS/seabios
+make menuconfig
+ --> CONFIG_COREBOOT=y
+ --> CONFIG_VGA_COREBOOT=y
+
 make
 ```
 

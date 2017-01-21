@@ -11,13 +11,13 @@ make
 
 Copy the resulting `bios.bin.elf` and `vgabios.bin` to a working directory, along with your previously compiled ROM.
 
-Add bios.bin.elf as elf/seabios.elf in the cbfs:
+Add bios.bin.elf as elf/seabios.elf to the cbfs:
 
 ```
 cbfstool coreboot.rom add -f bios.bin.elf -n elf/seabios.elf -t raw
 ```
 
-Add vgabios.bin as vgaroms/vgabios.bin in the cbfs:
+Add vgabios.bin as vgaroms/vgabios.bin to the cbfs:
 
 ```
 cbfstool coreboot.rom add -f vgabios.bin -n vgaroms/vgabios.bin -t raw

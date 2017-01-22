@@ -14,7 +14,7 @@ make
 ### Once it's compiled, make a payload containing the useful modules
 
 ```
-pkgdatadir=. ./grub-mkstandalone --grub-mkimage=./grub-mkimage -O i386-coreboot -o default_payload.elf --modules='ahci pata ehci uhci ohci usb_keyboard usbms part_msdos ext2 fat at_keyboard part_gpt usbserial_usbdebug cbfs' --fonts= --themes= --locales= -d grub-core/ /boot/grub/grub.cfg=./coreboot.cfg
+pkgdatadir=. ./grub-mkstandalone --grub-mkimage=./grub-mkimage -O i386-coreboot -o default_payload.elf --modules='ahci at_keyboard cbfs ehci ext2 fat ohci part_gpt part_msdos pata uhci usb_keyboard usbms usbserial_usbdebug' --install-modules='affs afs all_video bfs btrfs cbls cbmemc cbtime chain cmosdump cmostest configfile cpio cpio_be cryptodisk date datetime disk diskfilter echo eval exfat gfxterm_background gzio halt hdparm help hexdump hfs hfsplus iorw iso9660 jfs jpeg keystatus linux linux16 ls lsacpi lsmmap lspci memrw minicmd minix minix2 minix2_be minix3 minix3_be minix_be multiboot nativedisk newc nilfs2 normal ntfs odc ohci pcidump play png probe reboot regexp reiserfs romfs search serial setpci sfs squash4 syslinuxcfg test testload testspeed time udf ufs1 ufs1_be ufs2 uhci usbserial_ftdi usbserial_pl2303 usbtest videoinfo videotest xfs zfs' --fonts= --themes= --locales= -d grub-core/ /boot/grub/grub.cfg=./coreboot.cfg
 ```
 
 ### Optionally, add keymaps

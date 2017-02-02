@@ -106,6 +106,9 @@ EDID:
 00000060: 0a3c 810a 3c14 0000 09e5 9e08 0000 00fe  .<..<...........
 00000070: 0048 5631 3231 5758 342d 3132 300a 006c  .HV121WX4-120..l
 
+Variants: 'HV121WX4-110' and 'HV121WX4-100'
+(Exact same display, only a different coating)
+
 -------------------------------------------------------------------------------------------
 
 Vendor:   Samsung
@@ -152,9 +155,6 @@ From thinkwiki:
 * 'LP121WX3-TLC1' (LED) 0x15b315b3
 * 'LP121WX3-TLA1' (LED) 0x15b315b3
 * 'B121EW03 V3 ' (CCFL) 0x58c758c7
-(not normally fitted but possible mod since quite good colors)
-* 'HV121WX4-110' (CCFL) 0x58c758c7
-* 'HV121WX4-100' (CCFL) 0x58c758c7
 * 'LTN121AP02001' (CCFL) 0x58c758c7
 -------------------------------------------------------------------------------------------
 

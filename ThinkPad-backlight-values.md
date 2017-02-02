@@ -91,6 +91,7 @@ Type:     CCFL
 Value:    0x51615161
 Hz:       120
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+TESTED:   02/02/2017 - Kevin Keijzer
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....

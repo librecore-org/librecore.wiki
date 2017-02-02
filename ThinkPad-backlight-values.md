@@ -48,12 +48,12 @@ extract_string(unsigned char *x, int *valid_termination, int len)
 
 -------------------------------------------------------------------------------------------
 
-Vendor:   AU Optronics
-Model:    'B121EW03 V6 '
-Type:     CCFL
-Value:    0x58c758c7
-Hz:       110
-TESTED:   02/02/2017 - Kevin Keijzer (x2)
+Vendor:    AU Optronics
+Model:     'B121EW03 V6 '
+Type:      CCFL
+Value:     0x58c758c7
+Hz:        110
+TESTED:    02/02/2017 - Kevin Keijzer (x2)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....
@@ -67,12 +67,12 @@ EDID:
 
 -------------------------------------------------------------------------------------------
 
-Vendor:   AU Optronics
-Model:    'B121EW09 V3 '
-Type:     LED
-Value:    0x15b315b3
-Hz:       450
-TESTED:   02/02/2017 - Kevin Keijzer (x1)
+Vendor:    AU Optronics
+Model:     'B121EW09 V3 '
+Type:      LED
+Value:     0x15b315b3
+Hz:        450
+TESTED:    02/02/2017 - Kevin Keijzer (x1)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1140 0000 0000  ........0..@....

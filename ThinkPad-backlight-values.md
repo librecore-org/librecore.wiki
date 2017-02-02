@@ -2,7 +2,7 @@
 
 Run `sudo get-edid | xxd` to get the EDID printed. Test values with `sudo intel_reg write 0x00061254 <value>`.
 
-0x60016001 is a good starting point for most CCFL screens.
+0x58c758c7 is a good starting point for most CCFL screens.
 The default 0x06100610 generally works on all LED's, but can probably be finetuned.
 
 i945 currently works differently in coreboot (legacy backlight mode). That reg always remains the same,
@@ -200,7 +200,8 @@ EDID:
 Vendor:   LG
 Model:    LP141WX5
 Type:     LED
-Value:    0x16011601
+Value:    0x15b315b3
+Hz:       450
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3540 0000 0000  ........0.5@....
@@ -217,7 +218,8 @@ EDID:
 Vendor:   Samsung
 Model:    LTN141AT12
 Type:     LED
-Value:    0x06100610
+Value:    0x061a061a
+Hz:       1600
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3540 0000 0000  ........0.5@....

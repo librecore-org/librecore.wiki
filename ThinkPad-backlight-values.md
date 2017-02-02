@@ -69,7 +69,7 @@ EDID:
 Vendor:   AU Optronics
 Model:    'B121EW09 V3 '
 Type:     LED
-Value:    0x186a186a
+Value:    0x30d430d4
 Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
 
 EDID:
@@ -87,7 +87,7 @@ EDID:
 Vendor:   BOE-Hydis
 Model:    'HV121WX4-120'
 Type:     CCFL
-Value:    0x60016001
+Value:    0x61a861a8
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
 
 EDID:

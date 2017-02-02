@@ -218,8 +218,8 @@ EDID:
 Vendor:   Samsung
 Model:    LTN141AT12
 Type:     LED
-Value:    0x061a061a
-Hz:       1600
+Value:    0x15b315b3
+Hz:       450
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3540 0000 0000  ........0.5@....

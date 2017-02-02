@@ -51,8 +51,8 @@ extract_string(unsigned char *x, int *valid_termination, int len)
 Vendor:   AU Optronics
 Model:    'B121EW03 V6 '
 Type:     CCFL
-Value:    0x51615161
-Hz:       120
+Value:    0x58c758c7
+Hz:       110
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
 TESTED:   02/02/2017 - Kevin Keijzer
 
@@ -71,9 +71,10 @@ EDID:
 Vendor:   AU Optronics
 Model:    'B121EW09 V3 '
 Type:     LED
-Value:    0x186a186a
-Hz:       400
+Value:    0x15b315b3
+Hz:       450
 Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
+TESTED:   02/02/2017 - Kevin Keijzer
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1140 0000 0000  ........0..@....
@@ -90,8 +91,8 @@ EDID:
 Vendor:   BOE-Hydis
 Model:    'HV121WX4-120'
 Type:     CCFL
-Value:    0x51615161
-Hz:       120
+Value:    0x58c758c7
+Hz:       110
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
 TESTED:   02/02/2017 - Kevin Keijzer
 
@@ -129,8 +130,10 @@ EDID:
 Vendor:   Toshiba
 Model:    'LTD121EWVB'
 Type:     CCFL
-Value:    0x60016001
+Value:    0x58c758c7
+Hz:       110
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+TESTED:   02/02/2017 - Kevin Keijzer
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....
@@ -144,15 +147,15 @@ EDID:
 
 Guessed x200 displays
 From thinkwiki:
-* 'B121EW09 V2 ' (LED) 0x16011601
-* 'N121IB-L05' (LED) 0x16011601
-* 'LP121WX3-TLC1' (LED) 0x16011601
-* 'LP121WX3-TLA1' (LED) 0X16011601
-* 'B121EW03 V3 ' (CCFL) 0x60006000
+* 'B121EW09 V2 ' (LED) 0x15b315b3
+* 'N121IB-L05' (LED) 0x15b315b3
+* 'LP121WX3-TLC1' (LED) 0x15b315b3
+* 'LP121WX3-TLA1' (LED) 0x15b315b3
+* 'B121EW03 V3 ' (CCFL) 0x58c758c7
 (not normally fitted but possible mod since quite good colors)
-* 'HV121WX4-110' (CCFL) 0x60016001
-* 'HV121WX4-100' (CCFL) 0x60016001
-* 'LTN121AP02001' (CCFL) 0x60016001
+* 'HV121WX4-110' (CCFL) 0x58c758c7
+* 'HV121WX4-100' (CCFL) 0x58c758c7
+* 'LTN121AP02001' (CCFL) 0x58c758c7
 -------------------------------------------------------------------------------------------
 
 

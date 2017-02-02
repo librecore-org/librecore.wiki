@@ -88,8 +88,8 @@ EDID:
 Vendor:   BOE-Hydis
 Model:    'HV121WX4-120'
 Type:     CCFL
-Value:    0x61a861a8
-Hz:       100
+Value:    0x51615161
+Hz:       120
 Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
 
 EDID:

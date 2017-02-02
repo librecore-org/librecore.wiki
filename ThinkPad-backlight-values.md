@@ -165,8 +165,8 @@ From thinkwiki:
 Vendor:   AU Optronics
 Model:    B141EW04
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 00000000: 00ff ffff ffff ff00 30ae 3140 0000 0000  ........0.1@....
 00000010: 0110 0103 801e 1378 ea87 c594 574f 8c27  .......x....WO.'
@@ -182,8 +182,8 @@ Notes:    The screen is evenly lit on all brightness levels. The inverter does n
 Vendor:   LG
 Model:    LP141WX3
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3140 0000 0000  ........0.1@....
@@ -201,7 +201,6 @@ Vendor:   LG
 Model:    LP141WX5
 Type:     LED
 Value:    0x16011601
-Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3540 0000 0000  ........0.5@....
@@ -219,7 +218,6 @@ Vendor:   Samsung
 Model:    LTN141AT12
 Type:     LED
 Value:    0x06100610
-Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3540 0000 0000  ........0.5@....
@@ -236,8 +234,8 @@ EDID:
 Vendor:   Samsung
 Model:    LTN141W1-L05
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3140 0000 0000  ........0.1@....
@@ -254,8 +252,8 @@ EDID:
 Vendor:   Samsung
 Model:    LTN141WD-L05
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 3340 0000 0000  ........0.3@....
@@ -277,8 +275,8 @@ EDID:
 Vendor:   LG
 Model:    LP154W02
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 EDID:
 00000000: 00ff ffff ffff ff00 244d 8728 0000 0000  ........$M.(....
@@ -295,8 +293,8 @@ EDID:
 Vendor:   Samsung
 Model:    LTN154P3-L02
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 5340 0000 0000  ........0.S@....

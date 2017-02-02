@@ -53,8 +53,7 @@ Model:    'B121EW03 V6 '
 Type:     CCFL
 Value:    0x58c758c7
 Hz:       110
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
-TESTED:   02/02/2017 - Kevin Keijzer
+TESTED:   02/02/2017 - Kevin Keijzer (x1)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....
@@ -73,8 +72,7 @@ Model:    'B121EW09 V3 '
 Type:     LED
 Value:    0x15b315b3
 Hz:       450
-Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
-TESTED:   02/02/2017 - Kevin Keijzer
+TESTED:   02/02/2017 - Kevin Keijzer (x1)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1140 0000 0000  ........0..@....
@@ -93,8 +91,7 @@ Model:    'HV121WX4-120'
 Type:     CCFL
 Value:    0x58c758c7
 Hz:       110
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
-TESTED:   02/02/2017 - Kevin Keijzer
+TESTED:   02/02/2017 - Kevin Keijzer (x1)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....
@@ -115,8 +112,9 @@ Vendor:   Samsung
 Model:    LTN121AT03
 Edid string: 'LTN121AT03001'
 Type:     CCFL
-Value:    0x60016001
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
+Value:    0x58c758c7
+Hz:       110
+TESTED:   02/02/2017 - Kevin Keijzer (x1)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....
@@ -135,8 +133,7 @@ Model:    'LTD121EWVB'
 Type:     CCFL
 Value:    0x58c758c7
 Hz:       110
-Notes:    The screen is evenly lit on all brightness levels. The inverter does not buzz.
-TESTED:   02/02/2017 - Kevin Keijzer
+TESTED:   02/02/2017 - Kevin Keijzer (x3)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....

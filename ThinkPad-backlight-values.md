@@ -69,7 +69,7 @@ EDID:
 Vendor:   AU Optronics
 Model:    'B121EW09 V3 '
 Type:     LED
-Value:    0x30d430d4
+Value:    0x186a186a
 Notes:    There doesn't seem to be any flicker. The inverter does not buzz.
 
 EDID:

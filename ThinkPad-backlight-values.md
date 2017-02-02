@@ -109,8 +109,7 @@ Variants: 'HV121WX4-110' and 'HV121WX4-100'
 -------------------------------------------------------------------------------------------
 
 Vendor:   Samsung
-Model:    LTN121AT03
-Edid string: 'LTN121AT03001'
+Model:    'LTN121AT03001'
 Type:     CCFL
 Value:    0x58c758c7
 Hz:       110

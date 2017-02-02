@@ -53,7 +53,7 @@ Model:    'B121EW03 V6 '
 Type:     CCFL
 Value:    0x58c758c7
 Hz:       110
-TESTED:   02/02/2017 - Kevin Keijzer (x1)
+TESTED:   02/02/2017 - Kevin Keijzer (x2)
 
 EDID:
 00000000: 00ff ffff ffff ff00 30ae 1040 0000 0000  ........0..@....

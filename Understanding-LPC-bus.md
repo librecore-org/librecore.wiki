@@ -8,8 +8,11 @@ Optionally there are sideband signals that convey power management and interrupt
 
 Vendors such as SMSC, Winbond and Fintek are common providers of devices known as Super I/O's an Embedded Controllers. These devices provide a full complement of common legacy I/O peripherals such as, UARTs, parallel ports, PS2 mouse & kb.
 
+
+.. todo, explain:
+
 ```
- LCLK, LRESET#, LFRAME#, LAD[3:0], LDRQ#, SERIRQ, CLKRUN#, LPME#, LPCPD#, LSMI#
+CLKRUN#, LPME#, LPCPD#, LSMI#
 ```
 
 ..
